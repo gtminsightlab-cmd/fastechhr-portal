@@ -1,0 +1,157 @@
+/* FastechHR Portal Styles */
+:root {
+  --navy: #0b1f3a;
+  --navy-dark: #061428;
+  --blue: #1e4d8c;
+  --orange: #e85d04;
+  --orange-hover: #d14f00;
+  --light: #f7f9fc;
+  --white: #ffffff;
+  --gray: #5a6a7a;
+  --gray-light: #e8eef4;
+  --border: #dde3ea;
+  --shadow: 0 4px 24px rgba(11, 31, 58, 0.08);
+  --radius: 12px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--light);
+  color: var(--navy);
+  line-height: 1.65;
+  font-size: 16px;
+}
+header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.logo img { height: 40px; }
+nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+nav a {
+  text-decoration: none;
+  color: var(--navy);
+  font-weight: 500;
+  font-size: 0.92rem;
+  transition: color 0.2s;
+}
+nav a:hover { color: var(--orange); }
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+  color: white;
+  padding: 5rem 2rem;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: -0.5px;
+}
+.hero p {
+  font-size: 1.15rem;
+  opacity: 0.92;
+  max-width: 680px;
+  margin: 0 auto 2rem;
+  line-height: 1.7;
+}
+.btn {
+  display: inline-block;
+  background: var(--orange);
+  color: white;
+  padding: 0.85rem 1.6rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background 0.2s, transform 0.1s;
+  border: none;
+  cursor: pointer;
+}
+.btn:hover { background: var(--orange-hover); transform: translateY(-1px); }
+.btn-secondary {
+  background: transparent;
+  border: 1.5px solid white;
+  color: white;
+}
+.btn-secondary:hover { background: rgba(255,255,255,0.1); }
+.container { max-width: 1180px; margin: 0 auto; padding: 3rem 2rem; }
+.section { margin-bottom: 4rem; }
+.section h2 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--navy);
+  letter-spacing: -0.3px;
+}
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 1.8rem;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  transition: box-shadow 0.2s;
+}
+.card:hover { box-shadow: 0 8px 32px rgba(11, 31, 58, 0.12); }
+.card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: var(--navy);
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+.notice {
+  background: #fff8e6;
+  border-left: 4px solid var(--orange);
+  padding: 1.2rem 1.4rem;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+}
+.team {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+.team-member {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  text-align: center;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+.team-member img {
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  border: 3px solid var(--gray-light);
+}
+footer {
+  background: var(--navy-dark);
+  color: white;
+  text-align: center;
+  padding: 2.5rem 2rem;
+  font-size: 0.9rem;
+}
+img { max-width: 100%; height: auto; border-radius: 10px; }
+@media (max-width: 768px) {
+  .hero h1 { font-size: 2.1rem; }
+  .hero { padding: 3.5rem 1.5rem; }
+  header { padding: 1rem; }
+  nav { gap: 1rem; }
+  .container { padding: 2rem 1.2rem; }
+}
