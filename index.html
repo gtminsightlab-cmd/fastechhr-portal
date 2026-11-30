@@ -4,9 +4,83 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FastechHR — Client Journey</title>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<h1>Impaired Risk Specialists</h1>
-<p>Full professional portal. Connect to Vercel and add fastechhr.app.</p>
+<header>
+  <div class="logo"><img src="images/logo.png" alt="FastechHR"></div>
+  <nav>
+    <a href="#trauma">Trauma Room</a>
+    <a href="#proposal">Proposal</a>
+    <a href="#journey">Journey</a>
+    <a href="#cases">Cases</a>
+    <a href="#onboarding">Onboarding</a>
+    <a href="#documents">Documents</a>
+    <a href="#admin-fee">Admin Fee</a>
+    <a href="#faq">FAQ</a>
+    <a href="#team">Team</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<section class="hero">
+  <h1>Impaired Risk Specialists</h1>
+  <p>We keep you working when traditional carriers say no. No Certificate of Insurance means lost contracts and no job site access. We treat distressed accounts like trauma cases — triage fast, stop the bleeding, and get you back to work.</p>
+  <a href="#journey" class="btn">View Client Journey</a>
+  <a href="https://outlook.office.com/bookwithme/user/b93b5a77a3c64d379c8e1f7d3dae3aca@fastechhr.com?anonymous&ep=signature&ismsaljsauthenabled" class="btn btn-secondary" style="margin-left:0.8rem;">Review Proposal with Ronnie</a>
+</section>
+<div class="container">
+  <section id="trauma" class="section">
+    <h2>The Operating Room for Uninsurable Companies</h2>
+    <p style="margin-bottom:1.2rem;">Most of the market treats a distressed account like a lost cause. We treat it like a trauma case — triage fast, stop the bleeding, and get them back to work.</p>
+    <div class="card-grid">
+      <div class="card"><h3>Airway</h3><p>Can we work on this patient? Honest triage. We write construction, staffing, trucking, roofing, high X-mods, cancelled accounts. We don’t write asbestos or USL&H — and we say so immediately.</p></div>
+      <div class="card"><h3>Breathing</h3><p>Is the file alive? ACORD 130, current loss runs, X-mod worksheet. A complete file lets us move fast.</p></div>
+      <div class="card"><h3>Circulation</h3><p>Stop the bleeding. The coverage gap is the hemorrhage. A fast indication that holds as the bind price is the transfusion.</p></div>
+      <div class="card"><h3>Disability</h3><p>Check the brain. Does management understand the losses? Have they made changes? The agent’s story matters as much as the numbers.</p></div>
+      <div class="card"><h3>Exposure</h3><p>Cut the clothes off and look at every injury. Large losses, class codes, true payroll. Nothing gets hidden.</p></div>
+      <div class="card"><h3>Surgery</h3><p>Bind and finish setup in 5–10 days, sometimes two. Parallel payroll so nothing drops during the handoff.</p></div>
+    </div>
+  </section>
+  <section id="proposal" class="section">
+    <h2>Proposal Upload & Explainer</h2>
+    <div class="card">
+      <h3>Upload Your Proposal</h3>
+      <p>Agent or client can upload the proposal PDF. The system will extract key numbers and walk through the explainer.</p>
+      <input type="file" id="proposalFile" accept=".pdf,.docx" style="margin:1rem 0;">
+      <br>
+      <button onclick="explainProposal()" class="btn">Explain This Proposal</button>
+      <div id="explainer" style="margin-top:1rem;display:none;"></div>
+    </div>
+    <div class="card" style="margin-top:1.5rem;">
+      <h3>Contact Information (Fills Gaps in Proposal)</h3>
+      <p>Enter details the proposal does not have. These will auto-fill into the CSA and Carve-Out.</p>
+      <form id="contactForm" style="margin-top:1rem;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.8rem;">
+          <input type="text" id="companyName" placeholder="Company Name" style="padding:0.6rem;border:1px solid var(--border);border-radius:6px;">
+          <input type="text" id="ownerName" placeholder="Owner / Primary Contact" style="padding:0.6rem;border:1px solid var(--border);border-radius:6px;">
+          <input type="email" id="email" placeholder="Email" style="padding:0.6rem;border:1px solid var(--border);border-radius:6px;">
+          <input type="tel" id="phone" placeholder="Phone" style="padding:0.6rem;border:1px solid var(--border);border-radius:6px;">
+          <input type="text" id="address" placeholder="Address" style="padding:0.6rem;border:1px solid var(--border);border-radius:6px;grid-column:span 2;">
+          <input type="text" id="startDate" placeholder="Desired Start Date" style="padding:0.6rem;border:1px solid var(--border);border-radius:6px;">
+          <input type="text" id="payrollFreq" placeholder="Payroll Frequency" style="padding:0.6rem;border:1px solid var(--border);border-radius:6px;">
+        </div>
+        <button type="button" onclick="fillDocuments()" class="btn" style="margin-top:1rem;">Auto-Fill CSA & Carve-Out</button>
+      </form>
+      <div id="filledDocs" style="margin-top:1rem;display:none;"></div>
+    </div>
+  </section>
+  <section id="journey" class="section">
+    <h2>Client Journey</h2>
+    <p>Visual path from proposal to active coverage. Everyone knows what happens next.</p>
+    <div style="margin:1.5rem 0;text-align:center;">
+      <img src="images/coverage-starts.jpg" alt="When Coverage Actually Starts" style="max-width:100%;border-radius:10px;border:1px solid var(--border);">
+      <p style="font-size:0.85rem;color:var(--gray);margin-top:0.5rem;">Setup fee alone does not start coverage. Written confirmation is required.</p>
+    </div>
+  </section>
+</div>
+<footer>
+  <p>FastechHR — Impaired Risk Specialists · fastechhr.com · AI Support 904-650-7017</p>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
